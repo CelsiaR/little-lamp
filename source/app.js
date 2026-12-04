@@ -696,11 +696,12 @@ const GAMES = {
 /* ================= welcome: who is reading? ================= */
 function welcome() {
   const k = st.kid || {};
-  const w = sheet(`<div style="text-align:center"><div style="width:110px;height:110px;margin:0 auto 4px;font-size:100px">${ic('@logo')}</div><h2 style="justify-content:center">Welcome to Little Lamp!</h2>
+  const w = sheet(`<div style="text-align:center"><div class="wlogo">${ic('@logo')}</div><h2 style="justify-content:center">Welcome to Little Lamp!</h2>
    <p class="sub">Who is reading today?</p></div>
    <div class="row"><b><label for="kidName">What is your name?</label></b><input id="kidName" class="inp" maxlength="20" autocomplete="off" placeholder="Type your name" value="${esc(k.name || '')}"></div>
    <div class="row"><b>Are you a boy or a girl?</b><div class="kidg"><button data-g="boy" aria-pressed="${k.g === 'boy'}">${ic('👦🏾')}Boy</button><button data-g="girl" aria-pressed="${k.g === 'girl'}">${ic('👧🏾')}Girl</button></div></div>
    <button class="btn bigbtn" id="kidGo">${ic('✨')}Let’s go!</button><p class="sub" style="text-align:center;margin:10px 0 0">A grown-up reading? Just tap “Let’s go!”</p>`);
+  $('#shx', w)?.parentElement.remove();
   let g = k.g || '';
   w.addEventListener('click', e => {
     const b = e.target.closest('.kidg button');
@@ -717,7 +718,7 @@ function welcome() {
 function clipHTML(s) {
   const last = s.scenes.length - 1, picks = [...new Set([0, Math.floor(last / 2), last])];
   return `<div class="clip" data-id="${s.id}"><div class="clipin">
-    ${picks.map((k, n) => `<div class="shot" data-n="${n}">${sceneHTML(s.scenes[k])}</div>`).join('')}
+    ${picks.map((k, n) => `<div class="shot${n === picks.length - 1 ? ' poster' : ''}" data-n="${n}">${sceneHTML(s.scenes[k])}</div>`).join('')}
     <div class="shot card" data-n="${picks.length}"><div class="cardin">${ic(s.icon)}<b>What I learned about God</b><span>${T(s.lesson)}</span><em>${T(s.verse[0])} <small>${esc(s.verse[1])}</small></em></div></div>
     <div class="cap"></div><div class="bars"></div>
     <button class="clipplay" aria-label="Play the lesson clip">${ic('▶️')}<span>Watch the lesson clip</span></button></div></div>`;
