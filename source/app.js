@@ -5,15 +5,16 @@ const ICONS = window.ICONS || {};
 ICONS['@ark'] = 'data:image/svg+xml,' + encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 160"><defs><linearGradient id="h" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b9783c"/><stop offset="1" stop-color="#6e3f19"/></linearGradient><linearGradient id="r" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8a4f22"/><stop offset="1" stop-color="#5a3013"/></linearGradient><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d89a5a"/><stop offset="1" stop-color="#a86a32"/></linearGradient></defs><ellipse cx="100" cy="146" rx="84" ry="8" fill="#000" opacity=".18"/><path d="M8 88h184l-20 44q-72 20-144 0z" fill="url(#h)"/><path d="M14 100h172M20 114h160M30 127h140" stroke="#4e2a10" stroke-width="3" opacity=".45"/><path d="M8 88h184" stroke="#e7b07a" stroke-width="5" stroke-linecap="round"/><rect x="46" y="54" width="108" height="36" rx="3" fill="url(#w)"/><path d="M58 54v36M76 54v36M124 54v36M142 54v36" stroke="#7a4518" stroke-width="2.5" opacity=".5"/><path d="M36 58l64-36 64 36z" fill="url(#r)"/><path d="M36 58l64-36 64 36" fill="none" stroke="#b77436" stroke-width="4" stroke-linejoin="round"/><rect x="88" y="62" width="24" height="28" rx="11" fill="#3b1f0b"/><rect x="58" y="62" width="14" height="10" rx="2" fill="#3b1f0b"/><rect x="128" y="62" width="14" height="10" rx="2" fill="#3b1f0b"/></svg>`);
 ICONS['@logo'] = 'data:image/svg+xml,' + encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><defs><radialGradient id="g" cx=".5" cy=".46" r=".5"><stop offset="0" stop-color="#fff1b8"/><stop offset=".5" stop-color="#ffc94d" stop-opacity=".45"/><stop offset="1" stop-color="#ffb627" stop-opacity="0"/></radialGradient><linearGradient id="pg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffdf6"/><stop offset="1" stop-color="#efd9ad"/></linearGradient><linearGradient id="cv" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4f7ff0"/><stop offset="1" stop-color="#1f3d9c"/></linearGradient><linearGradient id="cl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6955a"/><stop offset="1" stop-color="#a9401a"/></linearGradient><linearGradient id="fl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff6b0"/><stop offset=".55" stop-color="#ffb21f"/><stop offset="1" stop-color="#ff6a13"/></linearGradient></defs><circle cx="100" cy="96" r="96" fill="url(#g)"/><ellipse cx="100" cy="170" rx="74" ry="8" fill="#000" opacity=".15"/><path d="M16 96Q60 80 100 98Q140 80 184 96L184 162Q140 148 100 168Q60 148 16 162Z" fill="url(#cv)"/><path d="M24 90Q64 76 98 96L98 160Q64 142 24 154Z" fill="url(#pg)"/><path d="M176 90Q136 76 102 96L102 160Q136 142 176 154Z" fill="url(#pg)"/><path d="M38 104Q64 96 88 108M38 117Q64 109 88 121M38 130Q64 122 88 134M162 104Q136 96 112 108M162 117Q136 109 112 121M162 130Q136 122 112 134" stroke="#d6bf91" stroke-width="3.5" fill="none" stroke-linecap="round"/><ellipse cx="102" cy="100" rx="44" ry="6" fill="#7a4a1c" opacity=".25"/><path d="M56 70Q58 100 100 102Q136 100 148 74L164 62Q142 68 128 66Q98 60 56 70Z" fill="url(#cl)"/><path d="M56 70Q98 60 128 66Q142 68 164 62" stroke="#ffc896" stroke-width="4" fill="none" stroke-linecap="round"/><circle cx="80" cy="84" r="3.5" fill="#ffd9a6"/><circle cx="96" cy="88" r="3.5" fill="#ffd9a6"/><circle cx="112" cy="86" r="3.5" fill="#ffd9a6"/><circle cx="160" cy="42" r="28" fill="#ffd36b" opacity=".35"/><path d="M160 14C176 34 178 52 161 62C144 52 145 34 160 14Z" fill="url(#fl)"/><path d="M161 34C168 45 168 54 161 59C154 54 154 45 161 34Z" fill="#fffbe2"/></svg>`);
 ICONS['@statue'] = 'data:image/svg+xml,' + encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 200"><defs><linearGradient id="a" x1="0" x2="1"><stop offset="0" stop-color="#b8860b"/><stop offset=".45" stop-color="#ffe27a"/><stop offset="1" stop-color="#a87406"/></linearGradient></defs><rect x="14" y="176" width="72" height="20" rx="4" fill="#8a6a2a"/><path d="M30 176L34 64Q50 54 66 64L70 176Z" fill="url(#a)"/><path d="M34 70L18 120L26 122L38 86M66 70L82 120L74 122L62 86" fill="url(#a)"/><circle cx="50" cy="40" r="18" fill="url(#a)"/><path d="M34 30Q50 8 66 30Z" fill="#c99a1a"/></svg>`);
-const ORDER = ['creation','eden','noah','babel','abraham','rebekah','joseph','moses','bush','redsea','manna','jericho','gideon','ruth','samuel','david','solomon','widow','naaman','jonah','josiah','furnace','daniel','esther','jesusborn','boyjesus','storm','feeding','samaritan','lostsheep','children','jairus','lepers','zacchaeus','coins'];
+const ORDER = ['creation','eden','noah','babel','abraham','rebekah','jacob','joseph','moses','bush','redsea','manna','tencommands','spies','donkey','jericho','gideon','ruth','samuel','david','jonathan','abigail','solomon','widow','carmel','oiljars','naaman','jonah','josiah','jeremiah','vegetables','furnace','daniel','esther','nehemiah','jesusborn','boyjesus','baptism','storm','jairus','feeding','walkwater','samaritan','marymartha','lostsheep','lostson','lazarus','lepers','children','zacchaeus','coins','feet','risen','pentecost','ethiopian','tabitha','rhoda','timothy','shipwreck','paradise'];
 const STORIES = (window.STORIES || []).slice().sort((x, y) => (ORDER.indexOf(x.id) + 1 || 99) - (ORDER.indexOf(y.id) + 1 || 99));
 const byId = {};
 STORIES.forEach((s, i) => { s.n = i + 1; byId[s.id] = s; });
 const PARTS = [
   { id: 'beginning', name: 'In the beginning', icon: '🌍', note: 'Genesis' },
   { id: 'people', name: '{G}’s people', icon: '⛺', note: 'Genesis to Ruth' },
-  { id: 'kings', name: 'Kings and prophets', icon: '👑', note: 'Samuel to Esther' },
-  { id: 'jesus', name: 'Jesus, {G}’s Son', icon: '🕊️', note: 'Matthew to John' }
+  { id: 'kings', name: 'Kings and prophets', icon: '👑', note: 'Samuel to Nehemiah' },
+  { id: 'jesus', name: 'Jesus, {G}’s Son', icon: '🕊️', note: 'Matthew to John' },
+  { id: 'church', name: 'The good news spreads', icon: '🔥', note: 'Acts to Revelation' }
 ];
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
@@ -202,7 +203,7 @@ const LY = {
   rainbow: '<i class="ly ly-rainbow"></i>', mist: '<i class="ly ly-mist"></i>',
   pillars: '<i class="ly ly-pillars"></i>', tpillars: '<i class="ly ly-pillars" style="--pc:rgba(150,110,60,.22)"></i>',
   pfloor: '<i class="ly ly-floor" style="--f1:#c98a3c;--f2:#8e5a22"></i>', tfloor: '<i class="ly ly-floor"></i>',
-  city: '<i class="ly ly-city"></i>', ncity: '<i class="ly ly-city" style="--cc:#2a3a6a;--cc2:#223159"></i>'
+  city: '<i class="ly ly-city"></i>', mud: '<i class="ly ly-mud"></i>', ncity: '<i class="ly ly-city" style="--cc:#2a3a6a;--cc2:#223159"></i>'
 };
 const BG = {
   space: ['#05071f', '#1b1450', 'stars'],
@@ -229,6 +230,7 @@ const BG = {
   palace: ['#6b2c2c', '#e0a458', 'pillars pfloor'],
   temple: ['#d8c39b', '#f7efdc', 'tpillars tfloor'],
   under: ['#08305a', '#1b78b0', 'bubbles'],
+  pit: ['#1e140d', '#7a5432', 'mud'],
   lake: ['#79c3ff', '#e6f6ff', 'sun clouds hills sea'],
   hills: ['#86ceff', '#f4fbff', 'sun clouds bhills sand']
 };
@@ -372,24 +374,47 @@ function activities(s) {
   host.innerHTML = `<div class="card glass win" style="text-align:center"><div class="bigic">${ic(s.icon)}</div><h2 style="color:var(--ink);text-shadow:none">The end of the story!</h2>
    <p class="sub" style="text-shadow:none;color:var(--soft)">Now play, answer, and win your sticker.</p></div>
    <div class="endopts"><button class="btn" id="g1">${ic('🎮')}Play: ${T(s.game.name)}</button>
+   <button class="btn alt" id="g4">${ic('🧩')}Bonus: Picture Puzzle</button>
    <button class="btn alt" id="g2">${ic('❓')}Skip to the quiz</button>
    <button class="btn alt" id="g3">${ic('🔁')}Read the story again</button></div>`;
   $('#g1').onclick = () => playGame(s);
   $('#g2').onclick = () => quiz(s);
   $('#g3').onclick = () => openStory(s);
+  $('#g4').onclick = () => playPuzzle(s);
 }
-function winCard(host, icon, title, msg, label, fn) {
+function winCard(host, icon, title, msg, label, fn, stars, extra) {
   snd('win'); confetti();
   const pr = praise('long'); setTimeout(pr.say, 500);
-  host.innerHTML = `<div class="card glass win"><div class="bigic">${ic(icon)}</div><h2 style="color:var(--ink);text-shadow:none">${esc(pr.text)}</h2><p class="godline">${ic('@logo')}${esc(pr.god)}</p><p style="color:var(--ink);text-shadow:none"><b>${esc(title)}</b> ${T(msg)}</p>
-   <button class="btn bigbtn" id="wn">${esc(label)}</button></div>`;
+  host.innerHTML = `<div class="card glass win"><div class="bigic">${ic(icon)}</div>${stars ? `<div class="stars" aria-label="${stars} of 3 stars">${[1, 2, 3].map(k => `<span class="${k <= stars ? 'on' : ''}" style="animation-delay:${.3 + k * .25}s">${ic('⭐')}</span>`).join('')}</div>` : ''}<h2 style="color:var(--ink);text-shadow:none">${esc(pr.text)}</h2><p class="godline">${ic('@logo')}${esc(pr.god)}</p><p style="color:var(--ink);text-shadow:none"><b>${esc(title)}</b> ${T(msg)}</p>
+   <button class="btn bigbtn" id="wn">${esc(label)}</button>${extra ? `<button class="btn alt bigbtn" id="wx" style="margin-top:10px">${extra[0]}</button>` : ''}</div>`;
   $('#wn', host).onclick = fn;
+  if (extra) $('#wx', host).onclick = extra[1];
+}
+/* every game counts slips, to give 1 to 3 stars */
+let misses = 0;
+const miss = () => { misses++; buzz(40); };
+const starsNow = () => misses === 0 ? 3 : misses <= 2 ? 2 : 1;
+function buzz(ms) { try { navigator.vibrate && navigator.vibrate(ms); } catch (e) {} }
+function burst(el) { /* sparkles fly out of whatever the child got right */
+  try {
+    const r = el.getBoundingClientRect(), b = document.createElement('div'); b.className = 'burst';
+    b.style.left = (r.left + r.width / 2) + 'px'; b.style.top = (r.top + r.height / 2) + 'px';
+    b.innerHTML = Array.from({ length: 8 }, (_, k) => `<i style="--a:${k * 45}deg">${k % 2 ? '✨' : '⭐'}</i>`).join('');
+    document.body.appendChild(b); setTimeout(() => b.remove(), 800); buzz(12);
+  } catch (e) {}
 }
 function playGame(s) {
   const host = actScreen(s, 'game', s.game.name);
-  const g = s.game;
-  const done = () => winCard(host, g.winIcon || s.icon, '', g.end || 'Great playing!', 'Next: Quiz', () => quiz(s));
+  const g = s.game; misses = 0;
+  const done = () => winCard(host, g.winIcon || s.icon, '', g.end || 'Great playing!', 'Next: Quiz', () => quiz(s), starsNow(), [ic('🧩') + 'Bonus: Picture Puzzle', () => playPuzzle(s)]);
   (GAMES[g.type] || GAMES.pick)(g, host, done);
+}
+function playPuzzle(s) {
+  const host = actScreen(s, 'game', 'Picture Puzzle'); misses = 0;
+  const busy = s.scenes.reduce((m, x) => ((x.it || []).length >= (m.it || []).length ? x : m), s.scenes[0]);
+  const last = busy;
+  GAMES.puzzle({ scene: last, prompt: 'Picture puzzle! Tap two pieces to swap them and fix the picture.' }, host,
+    () => winCard(host, '🧩', 'Puzzle done!', tok(last.t.split(/(?<=[.!?])\s/)[0]), 'Next: Quiz', () => quiz(s), starsNow()));
 }
 
 /* ---------------- quiz ---------------- */
@@ -525,11 +550,11 @@ const GAMES = {
     host.onclick = e => {
       const b = e.target.closest('.tile'); if (!b || b.disabled) return;
       if (+b.dataset.i === k) {
-        snd('good'); b.disabled = true; b.classList.add('good');
+        snd('good'); b.disabled = true; b.classList.add('good'); burst(b);
         const it = items[k], sl = $$('.slot', host)[k]; sl.classList.add('f'); sl.innerHTML = ic(it.e);
         if (g.bg && it.x != null) $('#ms', host).insertAdjacentHTML('beforeend', itemHTML([it.e, it.x, it.y, it.s, it.a]));
         if (++k === items.length) { host.onclick = null; setTimeout(done, 900); }
-      } else { snd('bad'); b.classList.remove('bad'); void b.offsetWidth; b.classList.add('bad'); toast(tok(g.miss || 'Not yet! What came next?')); }
+      } else { snd('bad'); miss(); b.classList.remove('bad'); void b.offsetWidth; b.classList.add('bad'); toast(tok(g.miss || 'Not yet! What came next?')); }
     };
   },
   /* memory pairs */
@@ -546,7 +571,7 @@ const GAMES = {
         moves++; $('#mv', host).textContent = moves;
         const [a, b] = open;
         if (a.dataset.e === b.dataset.e) {
-          setTimeout(() => { a.classList.add('got'); b.classList.add('got'); a.classList.remove('open'); b.classList.remove('open'); open = []; snd('good'); got++; $('#pr', host).textContent = got; if (got === n) { host.onclick = null; setTimeout(done, 700); } }, 350);
+          setTimeout(() => { a.classList.add('got'); b.classList.add('got'); a.classList.remove('open'); b.classList.remove('open'); open = []; snd('good'); burst(a); burst(b); got++; $('#pr', host).textContent = got; if (got === n) { host.onclick = null; misses = Math.max(0, moves - n - 2); setTimeout(done, 700); } }, 350);
         } else setTimeout(() => { a.classList.remove('open'); b.classList.remove('open'); open = []; }, 900);
       }
     };
@@ -566,11 +591,11 @@ const GAMES = {
     function hit(o) {
       if (o.dead || !run) return; o.dead = true;
       if (o.good) {
-        got++; snd('good'); $('#cn', host).textContent = got;
+        got++; snd('good'); burst(o.el); $('#cn', host).textContent = got;
         o.el.style.setProperty('--t', o.el.style.transform); o.el.classList.add('got');
         setTimeout(() => o.el.remove(), 360);
         if (got >= g.n) { run = false; setTimeout(() => { items.forEach(x => x.el.remove()); done(); }, 500); }
-      } else { snd('bad'); toast(tok(g.decoyMsg || 'Oops, not that one!')); o.el.remove(); }
+      } else { snd('bad'); miss(); toast(tok(g.decoyMsg || 'Oops, not that one!')); o.el.remove(); }
     }
     function loop(t) {
       if (!run || !document.body.contains(fd)) return;
@@ -599,7 +624,7 @@ const GAMES = {
       Array.from({ length: n }, (_, k) => { const cx = (k % cols + .5) / cols * 100 + (Math.random() * 8 - 4), cy = 22 + (Math.floor(k / cols) + .5) / rows * 72 + (Math.random() * 6 - 3); return `<button class="tgt ${g.dim ? 'dim' : ''}" data-k="${k}" style="left:${cx}%;top:${cy}%;--sz:${sz}px" aria-label="Tap">${ic(from[k % from.length])}</button>`; }).join('') + '</div>';
     host.onclick = e => {
       const b = e.target.closest('.tgt'); if (!b || b.dataset.ok) return;
-      b.dataset.ok = 1; c++; snd(g.dim ? 'pop' : 'good');
+      b.dataset.ok = 1; c++; snd(g.dim ? 'pop' : 'good'); burst(b);
       if (g.to) b.innerHTML = ic(g.to);
       if (g.gift) b.insertAdjacentHTML('beforeend', `<span class="gift">${ic(g.gift)}</span>`);
       if (g.dim) { b.classList.remove('dim'); b.classList.add('lit'); } else { b.classList.add('happy'); }
@@ -617,10 +642,10 @@ const GAMES = {
       $$('.choice .btn', host).forEach(b => b.onclick = () => {
         const o = q[2][+b.dataset.k];
         if (o[1]) {
-          snd('good'); b.classList.add('ok'); $$('.choice .btn', host).forEach(x => x.disabled = true);
+          snd('good'); burst(b); b.classList.add('ok'); $$('.choice .btn', host).forEach(x => x.disabled = true);
           $('#fbk', host).innerHTML = `<div class="fb">${ic('💡')} ${T(o[2] || 'Yes!')}</div><button class="btn bigbtn" id="nr" style="margin-top:12px">${r < g.rounds.length - 1 ? 'Next' : 'Finish'}</button>`;
           $('#nr', host).onclick = () => { r++; r < g.rounds.length ? show() : done(); };
-        } else { snd('bad'); b.classList.remove('no'); void b.offsetWidth; b.classList.add('no'); $('#fbk', host).innerHTML = `<div class="fb">${ic('🤔')} ${T(o[2] || 'Hmm, think again!')}</div>`; }
+        } else { snd('bad'); miss(); b.classList.remove('no'); void b.offsetWidth; b.classList.add('no'); $('#fbk', host).innerHTML = `<div class="fb">${ic('🤔')} ${T(o[2] || 'Hmm, think again!')}</div>`; }
       });
     }
     show();
@@ -641,7 +666,7 @@ const GAMES = {
       const b = e.target.closest('.cover'); if (!b || b.classList.contains('gone')) return;
       b.classList.add('gone'); const k = +b.dataset.k;
       if (hide[k]) {
-        got++; snd('good'); $('#cn', host).textContent = got;
+        got++; snd('good'); burst(b); $('#cn', host).textContent = got;
         $('#fd', host).insertAdjacentHTML('beforeend', `<span class="found" style="left:${b.style.left};top:calc(${b.style.top} - 46px)">${T(hide[k][1])}</span>`);
         if (got === tg.length) { host.onclick = null; setTimeout(done, 1300); }
       } else snd('tap');
@@ -654,8 +679,88 @@ const GAMES = {
     host.onclick = e => {
       const b = e.target.closest('.tile'); if (!b || b.disabled) return;
       const it = g.items[+b.dataset.k];
-      if (it[2]) { snd('good'); b.disabled = true; b.classList.add('good'); got++; $('#mt', host).style.width = (got / need * 100) + '%'; if (got === need) { host.onclick = null; setTimeout(done, 800); } }
-      else { snd('bad'); b.classList.remove('bad'); void b.offsetWidth; b.classList.add('bad'); toast(tok(it[3] || 'Not this one!')); }
+      if (it[2]) { snd('good'); burst(b); b.disabled = true; b.classList.add('good'); got++; $('#mt', host).style.width = (got / need * 100) + '%'; if (got === need) { host.onclick = null; setTimeout(done, 800); } }
+      else { snd('bad'); miss(); b.classList.remove('bad'); void b.offsetWidth; b.classList.add('bad'); toast(tok(it[3] || 'Not this one!')); }
+    };
+  },
+  /* put each picture in the right basket */
+  sort(g, host, done) {
+    const items = shuffle(g.items.slice()); let k = 0; const counts = g.bins.map(() => 0);
+    host.innerHTML = head(g) + `<div class="meter"><i id="mt"></i></div><div class="sortcur glass" id="cur"></div>
+      <div class="bins">${g.bins.map((b, i) => `<button class="bin glass" data-b="${i}">${ic(b[0])}<b>${T(b[1])}</b><span class="cnt" id="bc${i}">0</span></button>`).join('')}</div>`;
+    const cur = $('#cur', host);
+    const show = () => { const it = items[k]; cur.innerHTML = `<span class="sic">${ic(it[0])}</span><b>${T(it[1])}</b><small>Which basket?</small>`; cur.classList.remove('drop', 'in'); void cur.offsetWidth; cur.classList.add('in'); };
+    show();
+    host.onclick = e => {
+      const b = e.target.closest('.bin'); if (!b || host.dataset.lock) return;
+      const it = items[k], bi = +b.dataset.b;
+      if (bi === it[2]) {
+        host.dataset.lock = 1; snd('good'); burst(b); counts[bi]++; $('#bc' + bi, host).textContent = counts[bi];
+        b.classList.remove('hit'); void b.offsetWidth; b.classList.add('hit'); cur.classList.add('drop');
+        k++; $('#mt', host).style.width = (k / items.length * 100) + '%';
+        setTimeout(() => { delete host.dataset.lock; if (k === items.length) { host.onclick = null; done(); } else show(); }, 450);
+      } else { snd('bad'); miss(); cur.classList.remove('bad'); void cur.offsetWidth; cur.classList.add('bad'); toast(tok(g.miss || 'Hmm, try the other basket!')); }
+    };
+  },
+  /* pop the balloons with the right words */
+  balloons(g, host, done) {
+    const cols = ['#ff6b6b', '#ffb627', '#3fbf86', '#4aa3ff', '#b57cff', '#ff7fc8'];
+    host.innerHTML = head(g) + `<div class="field" id="fd">${bgHTML(g.bg || 'sky')}<div class="hud"><span>${ic('🎈')}<b id="cn">0</b> / ${g.n}</span></div></div>`;
+    const fd = $('#fd', host); let got = 0, items = [], spawnT = 0, last = 0, run = true, gi = 0;
+    const goodPool = shuffle(g.good.slice());
+    function spawn() {
+      const W = fd.clientWidth, good = Math.random() > .3, word = good ? goodPool[gi++ % goodPool.length] : pickOne(g.bad);
+      const el = document.createElement('button'); el.className = 'balloon'; el.style.setProperty('--c', pickOne(cols));
+      el.innerHTML = `<span>${esc(tok(word))}</span>`; el.setAttribute('aria-label', 'Balloon: ' + tok(word));
+      const o = { el, x: 6 + Math.random() * Math.max(10, W - 118), y: fd.clientHeight + 10, v: 36 + Math.random() * 24, good, w: Math.random() * 6.28 };
+      el.style.transform = `translate(${o.x}px,${o.y}px)`;
+      el.addEventListener('pointerdown', ev => { ev.preventDefault(); hit(o); });
+      fd.appendChild(el); items.push(o);
+    }
+    function hit(o) {
+      if (o.dead || !run) return;
+      if (o.good) {
+        o.dead = true; got++; snd('pop'); burst(o.el); $('#cn', host).textContent = got;
+        o.el.classList.add('popped'); setTimeout(() => o.el.remove(), 320);
+        if (got >= g.n) { run = false; setTimeout(() => { items.forEach(x => x.el.remove()); done(); }, 500); }
+      } else { snd('bad'); miss(); o.el.classList.remove('nope'); void o.el.offsetWidth; o.el.classList.add('nope'); toast(tok(g.badMsg || 'Not that one! Look for the good ones.')); }
+    }
+    function loop(t) {
+      if (!run || !document.body.contains(fd)) return;
+      const dt = Math.min(.05, (t - (last || t)) / 1000); last = t; spawnT -= dt;
+      if (spawnT <= 0 && items.filter(x => !x.dead).length < 5) { spawn(); spawnT = 1 + Math.random() * .5; }
+      for (const o of items) {
+        if (o.dead) continue;
+        o.y -= o.v * dt; o.w += dt * 1.6;
+        o.el.style.transform = `translate(${o.x + Math.sin(o.w) * 10}px,${o.y}px)`;
+        if (o.y < -160) { o.dead = true; o.el.remove(); }
+      }
+      items = items.filter(x => !x.dead || x.el.isConnected);
+      requestAnimationFrame(loop);
+    }
+    requestAnimationFrame(loop);
+  },
+  /* swap the pieces to fix the picture */
+  puzzle(g, host, done) {
+    const N = 3, pos = shuffle(Array.from({ length: N * N }, (_, i) => i));
+    if (pos.every((v, i) => v === i)) [pos[0], pos[1]] = [pos[1], pos[0]];
+    let sel = null, moves = 0;
+    const piece = t => `<div class="pzin" style="left:calc(${-(t % N)} * (100% + 4px));top:calc(${-Math.floor(t / N)} * (100% + 4px))">${sceneHTML(g.scene)}</div>`;
+    host.innerHTML = head(g) + `<div class="card glass" style="padding:10px 14px;display:flex;justify-content:space-between;align-items:center"><span class="sub">Moves: <b id="mv">0</b></span><button class="btn alt" id="peek" style="min-height:42px;font-size:15px;padding:0 14px">${ic('👀')}Peek</button></div>
+      <div class="pz" id="pz">${pos.map((t, i) => `<button class="pzs" data-i="${i}" aria-label="Puzzle piece">${piece(t)}</button>`).join('')}<div class="pzfull">${sceneHTML(g.scene)}</div></div>`;
+    const pz = $('#pz', host); stageObs.observe(pz);
+    $('#peek', host).onclick = () => { pz.classList.add('peek'); setTimeout(() => pz.classList.remove('peek'), 1500); };
+    pz.onclick = e => {
+      const b = e.target.closest('.pzs'); if (!b || pz.classList.contains('solved')) return;
+      if (sel === null) { sel = b; b.classList.add('sel'); snd('tap'); return; }
+      if (sel === b) { b.classList.remove('sel'); sel = null; return; }
+      const i = +sel.dataset.i, j = +b.dataset.i; [pos[i], pos[j]] = [pos[j], pos[i]];
+      sel.innerHTML = piece(pos[i]); b.innerHTML = piece(pos[j]); sel.classList.remove('sel');
+      [sel, b].forEach(x => { x.classList.remove('swap'); void x.offsetWidth; x.classList.add('swap'); });
+      moves++; $('#mv', host).textContent = moves;
+      if (pos[i] === i) burst(sel); if (pos[j] === j) burst(b);
+      snd(pos[i] === i || pos[j] === j ? 'good' : 'pop'); sel = null;
+      if (pos.every((v, k) => v === k)) { pz.classList.add('solved'); misses = Math.max(0, Math.floor((moves - 8) / 3)); snd('win'); setTimeout(done, 1300); }
     };
   },
   /* tap to walk, march around, or dip */
@@ -671,6 +776,7 @@ const GAMES = {
     if (mode === 'walk') wk.style.left = '10%';
     if (mode === 'dip') { wk.style.left = '50%'; wk.style.bottom = '30%'; }
     if (mode === 'laps') { wk.style.left = '50%'; wk.style.bottom = '8%'; }
+    if (mode === 'lift') { wk.style.left = '50%'; wk.style.bottom = '4%'; }
     function finish() {
       if (g.final) {
         btn.disabled = false; btn.textContent = g.final; btn.classList.add('coral');
@@ -680,10 +786,11 @@ const GAMES = {
     btn.onclick = () => {
       if (busy) return;
       if (!opened) { opened = true; tr.classList.add('open'); snd('win'); btn.textContent = g.action; return; }
-      busy = true; c++; snd('good');
+      busy = true; c++; snd('good'); burst(wk);
       $('#cn', host).textContent = c; $('#mt', host).style.width = (c / n * 100) + '%';
       if (mode === 'walk') { wk.style.left = (10 + 80 * c / n) + '%'; wk.classList.remove('hop'); void wk.offsetWidth; wk.classList.add('hop'); setTimeout(() => { busy = false; if (c === n) { btn.disabled = true; finish(); } }, 650); }
       if (mode === 'dip') { wk.style.bottom = '8%'; setTimeout(() => { wk.style.bottom = '30%'; }, 420); setTimeout(() => { busy = false; if (c === n) { wk.insertAdjacentHTML('beforeend', `<span class="gift">${ic('✨')}</span>`); btn.disabled = true; finish(); } }, 900); }
+      if (mode === 'lift') { wk.style.bottom = (4 + 66 * c / n) + '%'; setTimeout(() => { busy = false; if (c === n) { wk.insertAdjacentHTML('beforeend', `<span class="gift">${ic('✨')}</span>`); btn.disabled = true; finish(); } }, 500); }
       if (mode === 'laps') {
         const t0 = performance.now(), W = tr.clientWidth, H = tr.clientHeight;
         const step = t => { const p = Math.min(1, (t - t0) / 1100), a = Math.PI / 2 + p * Math.PI * 2; wk.style.left = (W / 2 + Math.cos(a) * W * .38) + 'px'; wk.style.bottom = (H * .46 - Math.sin(a) * H * .36 - 20) + 'px'; wk.style.transition = 'none'; if (p < 1) requestAnimationFrame(step); else { wk.style.transition = ''; busy = false; if (c === n) { btn.disabled = false; finish(); } } };

@@ -6,9 +6,9 @@ Animated Bible stories for children, with games, quizzes, lesson clips and stick
 
 On a phone, open the link and choose **Add to Home Screen** to install it like an app.
 
-- 35 stories from Creation to the Widow's Two Coins
+- 60 stories in Bible order, from Creation to God's promise of a new world (Revelation)
 - Every page read aloud in a warm, friendly voice
-- A mini-game, quiz, lesson clip and sticker for every story
+- A mini-game, a bonus picture puzzle, a quiz, a lesson clip and a sticker for every story, with 1 to 3 stars for each game
 - Cheers for the little reader by name
 
 Stories are retold in simple words from the Bible. Story voice made with the Kokoro voice model. 3D pictures: Microsoft Fluent Emoji (MIT licence).
